@@ -10,15 +10,16 @@
 
 </div>
 
-## 👨‍💻 `whoami`
+## 🖥️ ` About Me`
 
-```js
-const souryajeet = {
-  studying: "B.Tech, Computer Science & Engineering",
-  focus: ["Full-stack web", "AI", "APIs & databases"],
-  hackathons: ["Smart India Hackathon 2026", "VIT-AP Freshers Hackathon 2026"],
-  motto: "Learn by building",
-};
+```text
+   _____ _____       souryajeet@github
+  / ____/ ____|      ─────────────────────────────────────
+ | (___| (___        🎓 Degree     : B.Tech CSE
+  \___ \\___ \       💻 Focus      : Full-stack web, AI
+  ____) |___) |      🗄️ Also       : APIs & databases
+ |_____/_____/       🏆 Hackathons : SIH 2026, VIT-AP Freshers 2026
+                     ⚡ Motto      : Learn by building
 ```
 
 ## 🚀 Featured Projects
