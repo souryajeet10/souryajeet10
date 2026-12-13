@@ -10,7 +10,7 @@
 
 </div>
 
-## 🖥️ ` About Me`
+## 🖥️ `About Me`
 
 ```text
    _____ _____       souryajeet@github
@@ -22,13 +22,7 @@
                      ⚡ Motto      : Learn by building
 ```
 
-## 🚀 Featured Projects
 
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| 🍽️ **MessMate** | Live hostel mess menus for United Homes, Karnavati University | React, Firebase, Vite, PWA | [Live](https://messmate-uh.vercel.app) · [Code](https://github.com/souryajeet10/MessMate) |
-| 🗺️ **CampusLive** | Campus map for events, clubs and lost & found | React, Firestore, Leaflet, Tailwind | [Live](https://campuslive-vitap.vercel.app) · [Code](https://github.com/souryajeet10/CampusliveVITAP) |
-| 🌾 **KrishiLink** | Mandi price comparison and voice-assisted selling for farmers | JavaScript, Node, Express, Firebase | [Live](https://krishilink-production.up.railway.app/app.html) · [Code](https://github.com/souryajeet10/KrishiLink) |
 
 <div align="center">
 
@@ -41,7 +35,7 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=souryajeet10&show_icons=true&theme=tokyonight&hide_border=true" alt="stats"/>
 <img height="165" src="https://streak-stats.demolab.com?user=souryajeet10&theme=tokyonight&hide_border=true" alt="streak"/>
 
-## 🐍 Contribution Snake
+## 🐍 🟩 Commit Hunter
 
 <img src="https://raw.githubusercontent.com/souryajeet10/souryajeet10/output/snake.svg" alt="snake"/>
 
